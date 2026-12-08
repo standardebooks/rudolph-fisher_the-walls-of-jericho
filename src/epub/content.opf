@@ -31,9 +31,9 @@
 		<dc:title id="title">The Walls of Jericho</dc:title>
 		<meta property="file-as" refines="#title">Walls of Jericho, The</meta>
 		<dc:subject id="subject-1">African Americans </dc:subject>
-		<dc:subject id="subject-2">Harlem Renaissance </dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85001932</meta>
+		<dc:subject id="subject-2">Harlem Renaissance </dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85058929</meta>
 		<meta property="schema:genre">Fiction</meta>
